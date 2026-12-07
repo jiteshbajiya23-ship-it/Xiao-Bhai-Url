@@ -1,9 +1,9 @@
 {
-  "version": "1.31.0",
-  "build": 137,
+  "version": "1.31.1",
+  "build": 146,
   "apk_url": "https://github.com/jiteshbajiya23-ship-it/Xiao-Bhai-Url/releases/latest/download/XiaoBhaiDonghua.apk",
-  "sha256": "e64811094055ca5457a8d0f068ed8732fe6d0218b7e5386213ff09381f0d1051",
+  "sha256": "9cdf141dfde86f14e16d8e4def7528a6fd18b8f885257aa03938cb76555805ea",
   "size": 112899862,
-  "date": "2026-12-05",
-  "notes": "New \"New update\" page with release date, size and notes, plus Update Settings (Account > App updates).\nUpdates now download in the background: tap Update and you can close the app, a notification shows the progress and tells you when it is ready to install.\nNew Theme & Colours page: Follow system, Light, Dark, AMOLED, Monochrome, Monochrome OLED and a Dynamic colour palette (Android 12+).\nWatching a video for \"Remove ads\" gives a random 5 to 15 minutes without ads."
+  "date": "2026-12-07",
+  "notes": "Optimised the app."
 }
