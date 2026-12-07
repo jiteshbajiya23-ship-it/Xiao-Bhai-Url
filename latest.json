@@ -1,9 +1,9 @@
 {
-  "version": "1.31.1",
-  "build": 146,
+  "version": "1.31.2",
+  "build": 148,
   "apk_url": "https://github.com/jiteshbajiya23-ship-it/Xiao-Bhai-Url/releases/latest/download/XiaoBhaiDonghua.apk",
-  "sha256": "9cdf141dfde86f14e16d8e4def7528a6fd18b8f885257aa03938cb76555805ea",
-  "size": 112899862,
+  "sha256": "a1a3ae70675bee9f6aa7043b26a358e923aa5b446b50e9ee1298ed50d737d151",
+  "size": 112965398,
   "date": "2026-12-07",
   "notes": "Optimised the app."
 }
