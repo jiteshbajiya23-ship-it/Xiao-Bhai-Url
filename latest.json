@@ -1,9 +1,9 @@
 {
-  "version": "1.31.2",
-  "build": 148,
+  "version": "1.32.0",
+  "build": 150,
   "apk_url": "https://github.com/jiteshbajiya23-ship-it/Xiao-Bhai-Url/releases/latest/download/XiaoBhaiDonghua.apk",
-  "sha256": "a1a3ae70675bee9f6aa7043b26a358e923aa5b446b50e9ee1298ed50d737d151",
-  "size": 112965398,
-  "date": "2026-12-07",
-  "notes": "Optimised the app."
+  "sha256": "18e6814494141ceb141de0e670266917d921fe19c9345805d73990a993ba41cf",
+  "size": 112965566,
+  "date": "2026-12-09",
+  "notes": "Tap a download quality on the website and it opens in the app, with that episode's downloads ready."
 }
